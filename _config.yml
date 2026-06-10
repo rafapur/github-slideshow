@@ -17,9 +17,9 @@ plugins:
   - jemoji
 
 ## personalize your slide show
-title:       github-slideshow
-author:      GitHubTeacher
-description: A fun activity for learning Git and GitHub.
+title:       Victoria & Taekwondo
+author:      Papai
+description: Uma história de força, disciplina e amor.
 
 sass:
   style:     :compressed
